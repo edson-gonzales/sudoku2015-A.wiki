@@ -24,25 +24,25 @@ function generar(n) {
     kf = [];
     ks = [];
     kt = [];
-    rd = r()<.5;
+    rd = r()&#60 .5;
     al = z.length;
     rg = f(al*r());
-    for (var j = 0; j<10; j += 9) {
-        for (var h = 0; h<3; h++) {
+    for (var j = 0; j&#60 10; j += 9) {
+        for (var h = 0; h&#60 3; h++) {
             if (!h) {
                 m2(j);
             }
             m1(m, j+3*h, 3*h+3+j);
         }
     }
-    for (var j = 0; j<3; j++) {
+    for (var j = 0; j&#60 3; j++) {
         m[j] = m[9+j*3].concat(m[10+j*3].concat(m[11+j*3]));
     }
     m1(m, 0, 3);
     m[3] = m[0].concat(m[1].concat(m[2]));
-    for (var j = 0; j<9; j++) {
+    for (var j = 0; j&#60 9; j++) {
         d1[j] = j+1;
-        for (var h = 0; h<3; h++) {
+        for (var h = 0; h&#60 3; h++) {
             v = j*3+h;
             w = 9*(v%9)+f(v/9);
             m[0][v] = m[3][w];
@@ -53,21 +53,21 @@ function generar(n) {
     m1(m, 0, 3);
     m1(d1, 0, 9);
     sl = m[0].concat(m[1].concat(m[2]));
-    for (var v = 0; v<al; v++) {
+    for (var v = 0; v&#60 al; v++) {
         t = (rg+v)%al;
         k0 = z.charCodeAt(t);
         nv = (15 & k0)-n;
-        if (k0<=B && nv>=0 && nv<6) {
+        if (k0&#60 =B && nv>=0 && nv&#60 6) {
             cn = 0;
             d = k0 >> 8;
             s = (240 & k0) >> 4;
-            for (var h = 1+t; h<=s+t; h++) {
+            for (var h = 1+t; h&#60 =s+t; h++) {
                 k1 = z.charCodeAt(h)-B;
                 kf[0] = 15 & k1;
                 kf[1] = (240 & k1) >> 4;
                 kf[2] = (3840 & k1) >> 8;
                 kf[3] = k1 >> 12;
-                for (var j = 0; j<4; j += 2) {
+                for (var j = 0; j&#60 4; j += 2) {
                     cn += kf[j];
                     if (kf[j+1]) {
                         ks.push(cn, kf[j+1]);
@@ -76,13 +76,13 @@ function generar(n) {
                 }
             }
             q = f(r()*2)+nv*2+f(r()*(nv+1));
-            for (var h = s+1+t; h<=s+d+t; h++) {
+            for (var h = s+1+t; h&#60 =s+d+t; h++) {
                 kt[h-s-1-t] = z.charCodeAt(h)-B;
             }
-            for (var h = 0; h<kt.length-1; h += 3) {
+            for (var h = 0; h&#60 kt.length-1; h += 3) {
                 m1(kt, 2, h+3);
             }
-            for (var h = 0; h<q; h++) {
+            for (var h = 0; h&#60 q; h++) {
                 k3 = f(kt[h]/10);
                 ks.push(k3, kt[h]-k3*10);
             }
@@ -90,10 +90,10 @@ function generar(n) {
             break;
         }
     }
-    for (var h = 0; h<lg-1; h += 2) {
+    for (var h = 0; h&#60 lg-1; h += 2) {
         kr[sl[ks[h]]] = d1[ks[h+1]-1];
     }
-    for (var j = 0; j<81; j++) {
+    for (var j = 0; j&#60 81; j++) {
         s0 += kr[j] ? kr[j] : ".";
     }
     return s0;
@@ -107,9 +107,9 @@ function generar(n) {
         return (b);
     }
     function m2(a) {
-        for (var j = 0; j<9; j++) {
+        for (var j = 0; j&#60 9; j++) {
             m[j+a] = [];
-            for (var h = 0; h<9; h++) {
+            for (var h = 0; h&#60 9; h++) {
                 m[j+a][h] = a == 0 ? rd ? j*9+h : h*9+j : m[h][j];
             }
         }
