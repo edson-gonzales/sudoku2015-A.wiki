@@ -5,7 +5,7 @@
     * The configuration settings should support different levels according a range of missing numbers.
     * Each level should contain, the level name, top and bottom limits for the holes
 
-R. I found a page with algorithm to generate a complexity level of sudoku, the complexity is not defined by amount of numbers in the game, it is defined the time average that an user can solve the game that is calculate with the following algorithm
+**R.** I found a page with algorithm to generate a complexity level of sudoku, the complexity is not defined by amount of numbers in the game, it is defined the time average that an user can solve the game that is calculate with the following algorithm
 
 <pre>//n: nivel de dificultad (de 1 a 9);
 function generar(n) {
