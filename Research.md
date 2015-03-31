@@ -5,7 +5,7 @@
     * The configuration settings should support different levels according a range of missing numbers.
     * Each level should contain, the level name, top and bottom limits for the holes
 
-R. 
+R. http://www.mecs-press.org/ijmecs/ijmecs-v5-n3/IJMECS-V5-N3-7.pdf
 <pre>Sudoku puzzle ( [1]-[3],[[5]-[7],[15]-[16]) consists of
 9*9 grid and 3*3 blocks for all 81 cells. Each puzzle,
 which has unique solution, has some cells that have
