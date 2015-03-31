@@ -1,4 +1,4 @@
-##*Research*
+##*General Research*
 
 *Configure the complexity level of the Sudoku game in list In Progress*
 * Acceptance
